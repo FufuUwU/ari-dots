@@ -40,7 +40,7 @@ alias sudo='sudo '
 alias bashreload='source ~/.bashrc'
 alias swayreload='swaymsg reload && notify-send "SwayFX" "Configuration reloaded"'
 alias server='ssh ssh.doughmination.gay -l ari'
-alias serverlocal='ssh 172.25.0.92 -p 2020 -l ari
+alias serverlocal='ssh 172.25.0.92 -p 2020 -l ari'
 alias bashedit='nano ~/Projects/ari-dots/home/.bashrc'
 
 # enable programmable completion features (you don't need to enable
